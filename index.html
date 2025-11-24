@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Женский клуб | Пространство для женщин</title>
+    <style>
+        :root {
+            --milk: #FDF7F0;
+            --warm-beige: #F5E9DC;
+            --powder: #E9E2D8;
+            --burgundy: #8C4351;
+            --graphite: #4A4A4A;
+            --deep-gold: #B8954C;
+            --white: #FFFFFF;
+            --border-radius: 12px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background-color: var(--milk);
+            color: var(--graphite);
+            line-height: 1.6;
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: var(--burgundy);
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            color: var(--graphite);
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        .description {
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .benefits {
+            margin: 40px 0;
+        }
+
+        .benefits h2 {
+            text-align: center;
+            color: var(--burgundy);
+            margin-bottom: 30px;
+            font-size: 1.8rem;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            padding: 15px;
+            background-color: var(--powder);
+            border-radius: var(--border-radius);
+            transition: var(--transition);
+        }
+
+        .benefit-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .benefit-icon {
+            font-size: 1.5rem;
+            margin-right: 12px;
+            color: var(--deep-gold);
+            flex-shrink: 0;
+        }
+
+        .benefit-text {
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        @media (max-width: 900px) {
+            .benefits-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .testimonial {
+            background-color: var(--powder);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            margin: 40px 0;
+            text-align: center;
+            font-style: italic;
+        }
+
+        .image-container {
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .cta-block {
+            text-align: center;
+            margin: 60px 0 40px;
+        }
+
+        .cta-button {
+            background-color: var(--deep-gold);
+            color: white;
+            border: none;
+            padding: 18px 40px;
+            font-size: 1.2rem;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            transition: var(--transition);
+            margin-bottom: 15px;
+            width: 100%;
+            max-width: 300px;
+        }
+
+        .cta-button:hover {
+            background-color: var(--burgundy);
+            transform: translateY(-2px);
+        }
+
+        .cta-description {
+            font-size: 0.9rem;
+            color: var(--graphite);
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        /* Mobile styles */
+        @media (max-width: 600px) {
+            body {
+                padding: 20px 15px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .subtitle {
+                font-size: 1rem;
+            }
+
+            .description {
+                font-size: 1rem;
+            }
+
+            .benefits-list li {
+                font-size: 1rem;
+            }
+
+            .testimonial {
+                padding: 20px;
+                font-size: 0.95rem;
+            }
+
+            .cta-button {
+                padding: 15px 30px;
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Пространство, куда женщина возвращается к себе</h1>
+            <p class="subtitle">Здесь нет наставниц сверху. Только ты и пространство, которое помогает вспомнить себя</p>
+        </header>
+
+        <section class="description">
+            <p>Женский клуб — это пространство, где женщина получает возможность восстановить связь с собой: через тело, эмоции, мысли и душу. Программа строится как годовой цикл из 12 тем, которые раскрывают женскую природу постепенно, глубоко и экологично.</p>
+        </section>
+
+        <section class="benefits">
+            <h2>Участие в клубе — это не абстрактная «работа над собой», а конкретные изменения в качестве жизни</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <span class="benefit-icon">🧘</span>
+                    <span class="benefit-text">Чувство внутренней опоры и спокойствия</span>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-icon">📲</span>
+                    <span class="benefit-text">Ежедневные напоминания от бота Мира, которые помогают удерживать фокус на себе</span>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-icon">💡</span>
+                    <span class="benefit-text">Возвращение энергии и интереса к себе</span>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-icon">😌</span>
+                    <span class="benefit-text">Улучшение эмоционального фона и снижение перегрузки</span>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-icon">🧏‍♀️</span>
+                    <span class="benefit-text">Появление привычки слышать свои желания</span>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-icon">🙋‍♀️</span>
+                    <span class="benefit-text">Мягкая поддержка женского сообщества без сравнения и давления</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonial">
+            <p>Более 1000 женщин стали участницами программы и нашли в ней свое место силы. Многие возвращаются из года в год, потому что клуб поддерживает не только в моменте, но и в долгосрочной перспективе.</p>
+        </section>
+
+        <section class="image-container">
+            <img src="640х360.png" alt="Атмосфера женского клуба">
+        </section>
+
+        <section class="cta-block">
+            <button class="cta-button" id="ctaButton">Оставить заявку на звонок</button>
+            <p class="cta-description">Мы свяжемся с тобой, чтобы помочь принять взвешенное решение — без давления и навязчивых продаж.</p>
+        </section>
+    </div>
+
+    <script>
+        // Function to scroll the page if it doesn't fit on one screen
+        function ensurePageScroll() {
+            const pageHeight = document.documentElement.scrollHeight;
+            const windowHeight = window.innerHeight;
+
+            if (pageHeight <= windowHeight) {
+                // Add some content to ensure scrollability if needed
+                document.body.style.minHeight = (windowHeight + 100) + 'px';
+            }
+        }
+
+        // Function to send message to Telegram
+        function sendTelegramMessage() {
+            // In a real scenario, this would make an API call to a backend service
+            // that forwards the message to Telegram.
+            // For this standalone HTML file, we'll simulate the action
+            alert('Сообщение будет отправлено менеджеру @tasemenova. В реальном приложении здесь была бы отправка через Telegram API.');
+
+            // For actual implementation, you would need a backend service to handle Telegram integration
+            // because browsers don't allow direct API calls to Telegram due to CORS restrictions
+        }
+
+        // Event listener for CTA button
+        document.getElementById('ctaButton').addEventListener('click', function() {
+            // In a real application, this would open a form or send a message
+            sendTelegramMessage();
+        });
+
+        // Initialize page when loaded
+        window.addEventListener('load', ensurePageScroll);
+        window.addEventListener('resize', ensurePageScroll);
+    </script>
+</body>
+</html>
